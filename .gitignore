@@ -1,0 +1,16 @@
+# Unreal Engine 공식 이그노어 세팅
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vscode/
+.vs/
+*.sln
+*.suo
+*.pdb
+*.obj
+# 패키징된 결과물 폴더 제외
+Windows/
+WindowsNoEditor/
+# 로그 및 임시파일
+Build/
